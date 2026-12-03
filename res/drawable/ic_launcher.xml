@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Облачко сообщения на скруглённом квадрате; fillType на API 23 нет — только простые фигуры. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FF0B57D0"
+        android:pathData="M14,2h20a12,12 0 0 1 12,12v20a12,12 0 0 1 -12,12h-20a12,12 0 0 1 -12,-12v-20a12,12 0 0 1 12,-12z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M14,11h20a4,4 0 0 1 4,4v13a4,4 0 0 1 -4,4h-13l-7,6v-6a4,4 0 0 1 -4,-4v-13a4,4 0 0 1 4,-4z" />
+    <path android:fillColor="#FF0B57D0"
+        android:pathData="M16,17h16v2.4h-16z M16,22.6h11v2.4h-11z" />
+</vector>
