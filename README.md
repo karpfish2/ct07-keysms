@@ -31,8 +31,8 @@ KeySMS для кнопочного телефона **Ctyon CT07**: Android 6.0 
 - Открывает `sms:`/`smsto:` (с `sms_body`/`?body=`), `SEND text/plain`, `vnd.android-dir/mms-sms`.
 - Меню: новое, SIM, отчёт о доставке, звук, вибрация, цвет, тема, шрифт, «Сделать основным для SMS» (если не основное — баннер в списке).
 - Стоковые «Сообщения» не удалены, значок скрыт в KeyLauncher: только они принимают сотовое вещание (экстренные оповещения), OMACP
-  и индикатор голосовой почты. Разбор — в `debloat/README.md`.
-- Установка: `apps/sms/install.sh` (права, `settings put secure sms_default_application`, `appops set … WRITE_SMS allow`).
+  и индикатор голосовой почты. Разбор — в [`debloat/README.md`](https://github.com/karpfish2/ct07/blob/main/debloat/README.md).
+- Установка: `./install.sh` (права, `settings put secure sms_default_application`, `appops set … WRITE_SMS allow`).
   Откат на стоковые: `adb shell settings put secure sms_default_application com.android.mms`.
 
 ## Сборка и установка
